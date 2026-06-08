@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kalinaw Coffee Co. — A cozy sanctuary on C.M. Recto Ave, Manila. Specialty coffee, free board games, acoustic music, books, and collectible figurines. Open daily from 8 AM.">
+    <meta name="theme-color" content="#2b1a15">
+    <meta property="og:title" content="Kalinaw Coffee Co. | Recto, Manila">
+    <meta property="og:description" content="Where tranquility meets your daily brew. Coffee, board games, live acoustic music & more.">
+    <meta property="og:image" content="images/kalinaw-logo.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/kalinaw-logo.png" type="image/png">
+    <title>Kalinaw Coffee Co. | Cozy Café, Board Games & Music in Recto, Manila</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coffee: {
+                            50: '#fdf8f5', 100: '#f3e8e2', 200: '#e6d0c4', 300: '#d5b3a2',
+                            400: '#c0927a', 500: '#aa7359', 600: '#955d46', 700: '#7c4b38',
+                            800: '#643d2f', 900: '#523429', 950: '#2b1a15',
+                        },
+                        cozyDark: '#120c0a',
+                        cozyAmber: '#fdf6e2'
+                    },
+                    fontFamily: {
+                        serif: ['Georgia', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-title { font-family: 'Playfair Display', serif; }
+        .glow-amber { box-shadow: 0 0 50px -10px rgba(251, 191, 36, 0.25); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #2b1a15; }
+        ::-webkit-scrollbar-thumb { background: #aa7359; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #c0927a; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-up { animation: fadeUp 0.8s ease-out forwards; }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(18,12,10,0.85) 0%, rgba(18,12,10,0.7) 50%, rgba(18,12,10,1) 100%), url('images/acoustic-lounge.png');
+            background-size: cover; background-position: center;
+        }
+        #hero-slider-img { transition: opacity 0.4s ease; }
+        .gallery-item img { transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .menu-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+        .menu-table th { text-align: left; font-size: 0.625rem; text-transform: uppercase; letter-spacing: 0.1em; color: #7c4b38; padding-bottom: 0.75rem; border-bottom: 1px solid #523429; }
+        .menu-table th:not(:first-child), .menu-table td:not(:first-child) { text-align: right; }
+        .menu-table td { padding: 0.75rem 0; border-bottom: 1px solid rgba(82,52,41,0.35); color: #f3e8e2; }
+        .menu-table td:not(:first-child) { color: #f59e0b; font-weight: 600; }
+        .price-muted { color: #643d2f !important; }
+    </style>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Kalinaw Coffee Co.","image":"images/kalinaw-logo.png","address":{"@type":"PostalAddress","streetAddress":"1914 C.M. Recto Avenue","addressLocality":"Quiapo, Manila","postalCode":"1624","addressCountry":"PH"},"telephone":"+63-945-528-8960","email":"franchise@kalinawcoffee.com","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"02:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"08:00","closes":"00:00"}],"url":"https://www.facebook.com/profile.php?id=61562038970374"}
+    </script>
+</head>
+<body class="bg-cozyDark text-coffee-100 selection:bg-coffee-600 selection:text-white">
+
+    <div class="bg-coffee-950 text-coffee-300 text-xs text-center py-2 px-4 border-b border-coffee-900/40 flex items-center justify-center gap-2">
+        <span class="inline-flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span>Open daily from 8 AM · 1914 C.M. Recto Ave, Quiapo, Manila — Coffee, live tunes & board games await!</span>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-cozyDark/90 backdrop-blur-md border-b border-coffee-900/40 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="relative w-12 h-12 rounded-full overflow-hidden border border-coffee-500/30 bg-white p-1 transition-transform group-hover:scale-105">
+                    <img src="images/kalinaw-logo.png" alt="Kalinaw Coffee Co. Logo" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <span class="font-title text-xl font-bold tracking-wider text-white block group-hover:text-coffee-300 transition-colors">Kalinaw</span>
+                    <span class="text-[10px] tracking-widest text-coffee-400 uppercase block -mt-1">Coffee Co.</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#about" class="text-coffee-200 hover:text-white transition-colors">The Café</a>
+                <a href="#vibe" class="text-coffee-200 hover:text-white transition-colors">Our Vibe</a>
+                <a href="#menu" class="text-coffee-200 hover:text-white transition-colors">Menu</a>
+                <a href="#gallery" class="text-coffee-200 hover:text-white transition-colors">Gallery</a>
+                <a href="#contact" class="text-coffee-200 hover:text-white transition-colors">Contact & Franchise</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a href="https://www.facebook.com/profile.php?id=61562038970374" target="_blank" rel="noopener noreferrer" class="text-coffee-300 hover:text-white text-xl p-2 transition-colors" title="Follow us on Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-coffee-600 hover:bg-coffee-500 text-white text-xs uppercase tracking-wider font-semibold py-2.5 px-5 rounded-full transition-all shadow-md"><i class="fa-solid fa-mug-hot"></i> Visit Us</a>
+                <button id="mobile-menu-btn" class="md:hidden text-coffee-300 hover:text-white focus:outline-none text-2xl p-2"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-coffee-950 border-b border-coffee-900 px-4 py-6 space-y-4">
+            <a href="#about" class="block text-coffee-200 hover:text-white font-medium transition-colors mobile-link">The Café</a>
+            <a href="#vibe" class="block text-coffee-200 hover:text-white font-medium transition-colors mobile-link">Our Vibe</a>
+            <a href="#menu" class="block text-coffee-200 hover:text-white font-medium transition-colors mobile-link">Menu</a>
+            <a href="#gallery" class="block text-coffee-200 hover:text-white font-medium transition-colors mobile-link">Gallery</a>
+            <a href="#contact" class="block text-coffee-200 hover:text-white font-medium transition-colors mobile-link">Contact & Franchise</a>
+            <hr class="border-coffee-900">
+            <a href="https://www.facebook.com/profile.php?id=61562038970374" target="_blank" class="flex items-center gap-3 text-coffee-300 hover:text-white transition-colors"><i class="fab fa-facebook text-xl"></i><span>Kalinaw Coffee Facebook Page</span></a>
+        </div>
+    </header>
+
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 hero-bg">
+        <div class="absolute inset-0 z-0 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-amber-500/10 blur-[120px] glow-amber"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-coffee-700/10 blur-[120px]"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8 text-center lg:text-left animate-fade-up">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-coffee-900/60 border border-coffee-700/30 text-coffee-300 text-xs font-semibold uppercase tracking-wider"><i class="fa-solid fa-map-pin text-amber-500"></i> Recto Avenue, Manila</div>
+                <h1 class="font-title text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">Where Tranquility <br class="hidden sm:inline">Meets Your <span class="text-coffee-400 italic">Daily Brew</span></h1>
+                <p class="text-coffee-200 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">Escape the bustle of Manila in your cozy sanctuary along C.M. Recto. Sip handcrafted coffees, play board games with friends, and enjoy late-night acoustic music in an ambient space designed for your comfort.</p>
+                <div class="grid grid-cols-3 gap-3 max-w-md mx-auto lg:mx-0 pt-2 text-center text-xs text-coffee-300">
+                    <div class="p-3 bg-coffee-900/30 border border-coffee-800/40 rounded-xl"><i class="fa-solid fa-dice text-amber-500 text-xl mb-1.5 block"></i><span>Board Games</span></div>
+                    <div class="p-3 bg-coffee-900/30 border border-coffee-800/40 rounded-xl"><i class="fa-solid fa-guitar text-amber-500 text-xl mb-1.5 block"></i><span>Acoustic Music</span></div>
+                    <div class="p-3 bg-coffee-900/30 border border-coffee-800/40 rounded-xl"><i class="fa-solid fa-mask text-amber-500 text-xl mb-1.5 block"></i><span>Collectible Figurines</span></div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                    <a href="#menu" class="bg-coffee-600 hover:bg-coffee-500 text-white font-semibold py-3.5 px-8 rounded-full transition-all text-sm tracking-wide text-center">Explore Our Menu</a>
+                    <a href="#gallery" class="bg-coffee-950/80 hover:bg-coffee-900 border border-coffee-800/60 text-coffee-200 hover:text-white font-semibold py-3.5 px-8 rounded-full transition-all text-sm tracking-wide text-center">Take a Virtual Tour</a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <div class="relative max-w-md mx-auto aspect-square bg-coffee-950 rounded-2xl overflow-hidden shadow-2xl border-4 border-coffee-900 p-3 glow-amber">
+                    <div class="w-full h-full rounded-lg overflow-hidden relative group">
+                        <img id="hero-slider-img" src="images/acoustic-lounge.png" alt="Kalinaw Coffee acoustic lounge interior" class="w-full h-full object-cover transition-all duration-700 ease-in-out group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span class="text-amber-500 font-semibold text-xs uppercase tracking-wider block mb-1">Cozy Nook & Live Music</span>
+                            <h3 id="hero-slider-title" class="font-title text-xl font-bold text-white leading-tight">Comfortable Lounging</h3>
+                            <p id="hero-slider-desc" class="text-coffee-300 text-xs mt-1">Plush leather seating accompanied by acoustic instruments, perfect for late-night music sessions.</p>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 flex gap-1.5 bg-cozyDark/80 backdrop-blur-sm p-1.5 rounded-full border border-coffee-800/50">
+                        <button onclick="changeHeroSlide('images/acoustic-lounge.png', 'Comfortable Lounging', 'Plush leather seating accompanied by acoustic instruments, perfect for late-night music sessions.')" class="w-3 h-3 rounded-full bg-amber-500 transition-all duration-300" id="dot-0" aria-label="Acoustic lounge"></button>
+                        <button onclick="changeHeroSlide('images/collaboration-table.png', 'Modern Meeting Room', 'Premium board game table ready for friendly group strategy and delicious matchas.')" class="w-3 h-3 rounded-full bg-coffee-800 hover:bg-coffee-600 transition-all duration-300" id="dot-1" aria-label="Collaboration table"></button>
+                        <button onclick="changeHeroSlide('images/warm-dining-area.png', 'Warm Atmosphere', 'Amber lit dining tables surrounded by cozy murals and detailed miniature figures.')" class="w-3 h-3 rounded-full bg-coffee-800 hover:bg-coffee-600 transition-all duration-300" id="dot-2" aria-label="Dining area"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-coffee-900/60 bg-coffee-950/40 backdrop-blur-sm py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div><span class="block text-3xl font-bold font-title text-white">08:00 AM</span><span class="text-xs text-coffee-400 uppercase tracking-widest mt-1 block">Opens Daily</span></div>
+            <div class="border-l border-coffee-900/50"><span class="block text-3xl font-bold font-title text-white">100%</span><span class="text-xs text-coffee-400 uppercase tracking-widest mt-1 block">Arabica Beans</span></div>
+            <div class="border-l border-coffee-900/50"><span class="block text-3xl font-bold font-title text-white">15+</span><span class="text-xs text-coffee-400 uppercase tracking-widest mt-1 block">Board Games</span></div>
+            <div class="border-l border-coffee-900/50"><span class="block text-3xl font-bold font-title text-white">Infinite</span><span class="text-xs text-coffee-400 uppercase tracking-widest mt-1 block">Cozy Vibes</span></div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <div class="text-coffee-400 font-semibold tracking-widest text-xs uppercase">The Story & Culture</div>
+                <h2 class="font-title text-3xl sm:text-4xl font-black text-white leading-tight">"Kalinaw" — Finding peace and serenity in the heart of University Belt.</h2>
+                <p class="text-coffee-200 leading-relaxed text-sm sm:text-base">Located in Recto, Manila, Kalinaw Coffee Co. was built as a creative sanctuary for students, bookworms, geeks, and collectors alike. Our name represents tranquility, offering a warm ambient respite away from the loud bustling streets of the capital.</p>
+                <p class="text-coffee-300 leading-relaxed text-sm">Step inside and you'll immediately discover we are more than just espresso. We offer a space filled with collectible superhero figurines, stacks of the world's most engaging board games, shelves of compelling literature, and acoustic music corners featuring acoustic guitars and ukuleles available for anyone to play.</p>
+                <div class="space-y-3 pt-4">
+                    <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0 mt-0.5"><i class="fa-solid fa-check text-xs"></i></div><div><strong class="text-white block text-sm">Premium Local & International Beans</strong><span class="text-xs text-coffee-300">Expertly extracted brews that satisfy casual tasters and coffee connoisseurs alike.</span></div></div>
+                    <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0 mt-0.5"><i class="fa-solid fa-check text-xs"></i></div><div><strong class="text-white block text-sm">Free Premium Board Games & Books</strong><span class="text-xs text-coffee-300">No screen-time required. Play Jenga, Exploding Kittens, Scrabble, Coup, and more.</span></div></div>
+                    <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0 mt-0.5"><i class="fa-solid fa-check text-xs"></i></div><div><strong class="text-white block text-sm">Acoustic Sessions & Creative Community</strong><span class="text-xs text-coffee-300">Grab an acoustic guitar off our stand and jam, or join one of our relaxed live music nights.</span></div></div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="space-y-4">
+                    <div class="rounded-xl overflow-hidden border border-coffee-800"><img src="images/board-games-shelf.png" alt="Board game shelf" loading="lazy" class="w-full object-cover aspect-[4/5] hover:scale-105 transition-transform duration-500"></div>
+                    <div class="p-6 bg-coffee-950/60 rounded-xl border border-coffee-800/40 text-center"><span class="font-title text-3xl font-bold text-white block">15+</span><span class="text-[10px] uppercase text-amber-500 tracking-wider">Premium Board Games</span></div>
+                </div>
+                <div class="space-y-4 pt-8">
+                    <div class="p-6 bg-coffee-900/30 rounded-xl border border-coffee-800/40 text-center"><span class="font-title text-2xl font-bold text-white block">Acoustic</span><span class="text-[10px] uppercase text-amber-500 tracking-wider">Instruments Stand</span></div>
+                    <div class="rounded-xl overflow-hidden border border-coffee-800"><img src="images/acoustic-guitar-ukulele.png" alt="Acoustic guitar" loading="lazy" class="w-full object-cover aspect-[4/5] hover:scale-105 transition-transform duration-500"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vibe" class="bg-coffee-950/20 border-y border-coffee-900/60 py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <div class="text-coffee-400 font-semibold tracking-widest text-xs uppercase">Interactive Vibe Guide</div>
+                <h2 class="font-title text-3xl sm:text-4xl font-black text-white">What is your Kalinaw Mood?</h2>
+                <p class="text-coffee-300 text-sm">Select a mood below to see how Kalinaw Coffee Co. delivers.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button onclick="setMood('play')" id="mood-btn-play" class="px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-coffee-600 text-white border border-coffee-500 transition-all"><i class="fa-solid fa-dice-d6 mr-2"></i> Play Board Games</button>
+                <button onclick="setMood('study')" id="mood-btn-study" class="px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-coffee-950/80 text-coffee-300 border border-coffee-800 hover:bg-coffee-900 transition-all"><i class="fa-solid fa-book mr-2"></i> Read & Study</button>
+                <button onclick="setMood('jam')" id="mood-btn-jam" class="px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-coffee-950/80 text-coffee-300 border border-coffee-800 hover:bg-coffee-900 transition-all"><i class="fa-solid fa-music mr-2"></i> Jam Acoustically</button>
+                <button onclick="setMood('marvel')" id="mood-btn-marvel" class="px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-coffee-950/80 text-coffee-300 border border-coffee-800 hover:bg-coffee-900 transition-all"><i class="fa-solid fa-mask mr-2"></i> Geeks & Collectibles</button>
+            </div>
+            <div id="mood-card" class="bg-coffee-950/60 rounded-2xl border border-coffee-800 p-8 max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center transition-all duration-300">
+                <div class="md:col-span-5 rounded-lg overflow-hidden border border-coffee-800"><img id="mood-img" src="images/board-games-shelf.png" alt="Board games" class="w-full aspect-[4/3] object-cover"></div>
+                <div class="md:col-span-7 space-y-4">
+                    <div id="mood-tag" class="text-xs uppercase font-bold text-amber-500 tracking-wider">Social Playtime</div>
+                    <h3 id="mood-title" class="font-title text-2xl font-bold text-white">Unplug and Roll the Dice</h3>
+                    <p id="mood-desc" class="text-coffee-200 text-sm leading-relaxed">Gather your friends around a massive wooden table and dive into classic card and board games — from Exploding Kittens to Coup and Jenga!</p>
+                    <div class="flex flex-wrap gap-2 pt-2" id="mood-tags">
+                        <span class="px-2.5 py-1 rounded bg-coffee-900 text-coffee-300 text-xs font-medium">Exploding Kittens</span>
+                        <span class="px-2.5 py-1 rounded bg-coffee-900 text-coffee-300 text-xs font-medium">Coup</span>
+                        <span class="px-2.5 py-1 rounded bg-coffee-900 text-coffee-300 text-xs font-medium">UNO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section id="menu" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+            <div class="space-y-4">
+                <div class="text-coffee-400 font-semibold tracking-widest text-xs uppercase">Our Menu</div>
+                <h2 class="font-title text-3xl sm:text-4xl font-black text-white">Coffee, Wine & Comfort Food</h2>
+                <p class="text-coffee-300 text-sm max-w-xl italic font-title">"with coffee or wine, everything's fine"</p>
+            </div>
+            <div class="flex flex-wrap gap-2" id="menu-filters">
+                <button onclick="filterMenu('all')" id="menu-btn-all" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-600 text-white transition-all">All</button>
+                <button onclick="filterMenu('caffeine')" id="menu-btn-caffeine" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Caffeine</button>
+                <button onclick="filterMenu('anti-caffeine')" id="menu-btn-anti-caffeine" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Anti-Caffeine</button>
+                <button onclick="filterMenu('wine')" id="menu-btn-wine" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Wine</button>
+                <button onclick="filterMenu('frappe')" id="menu-btn-frappe" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Frappe</button>
+                <button onclick="filterMenu('rice-meal')" id="menu-btn-rice-meal" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Rice Meal</button>
+                <button onclick="filterMenu('waffle')" id="menu-btn-waffle" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Waffle</button>
+                <button onclick="filterMenu('bagel')" id="menu-btn-bagel" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Bagel</button>
+                <button onclick="filterMenu('pasta')" id="menu-btn-pasta" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Pasta</button>
+                <button onclick="filterMenu('bar-chow')" id="menu-btn-bar-chow" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Bar Chow</button>
+                <button onclick="filterMenu('add-ons')" id="menu-btn-add-ons" class="menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white transition-all">Add-Ons</button>
+            </div>
+        </div>
+        <div id="menu-container" class="space-y-14">
+                <!-- Caffeine -->
+                <div class="menu-category" data-category="caffeine">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Caffeine</h3><div class="flex-1 h-px bg-coffee-800"></div><span class="text-[10px] text-coffee-500 uppercase tracking-widest hidden sm:inline">Hot · Iced</span>
+                    </div>
+                    <table class="menu-table">
+                        <thead><tr><th>Item</th><th>Hot</th><th>Iced</th></tr></thead>
+                        <tbody>
+                            <tr><td>Brewed Coffee</td><td>₱89</td><td class="price-muted">—</td></tr>
+                            <tr><td>Americano</td><td>₱109</td><td>₱129</td></tr>
+                            <tr><td>Vietnamese Coffee</td><td class="price-muted">—</td><td>₱149</td></tr>
+                            <tr><td>Cappuccino</td><td>₱119</td><td class="price-muted">—</td></tr>
+                            <tr><td>Cafe Latte</td><td>₱119</td><td>₱149</td></tr>
+                            <tr><td>Hazelnut Latte</td><td>₱129</td><td>₱159</td></tr>
+                            <tr><td>Caramel Latte</td><td>₱129</td><td>₱159</td></tr>
+                            <tr><td>Spanish Latte</td><td>₱139</td><td>₱159</td></tr>
+                            <tr><td>Sea Salt Latte</td><td class="price-muted">—</td><td>₱169</td></tr>
+                            <tr><td>Cafe Mocha</td><td>₱139</td><td>₱169</td></tr>
+                            <tr><td>Pumpkin Spice</td><td>₱139</td><td>₱169</td></tr>
+                            <tr><td>Tiramisu Latte</td><td class="price-muted">—</td><td>₱189</td></tr>
+                            <tr><td>Caramel Macchiato</td><td>₱149</td><td>₱169</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Anti-Caffeine -->
+                <div class="menu-category" data-category="anti-caffeine">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Anti-Caffeine</h3><div class="flex-1 h-px bg-coffee-800"></div><span class="text-[10px] text-coffee-500 uppercase tracking-widest hidden sm:inline">Hot · Iced</span>
+                    </div>
+                    <table class="menu-table">
+                        <thead><tr><th>Item</th><th>Hot</th><th>Iced</th></tr></thead>
+                        <tbody>
+                            <tr><td>Matcha Latte</td><td>₱139</td><td>₱169</td></tr>
+                            <tr><td>Strawberry Matcha</td><td class="price-muted">—</td><td>₱199</td></tr>
+                            <tr><td>Milk Chocolate</td><td>₱119</td><td>₱139</td></tr>
+                            <tr><td>Summer Kiss <span class="sub">(leaves)</span></td><td>₱159</td><td>₱139</td></tr>
+                            <tr><td>Berry Berry Soda</td><td class="price-muted">—</td><td>₱129</td></tr>
+                            <tr><td>Green Apple Soda</td><td class="price-muted">—</td><td>₱129</td></tr>
+                            <tr><td>Blueberry Soda</td><td class="price-muted">—</td><td>₱129</td></tr>
+                            <tr><td>House Blend Iced Tea</td><td class="price-muted">—</td><td>₱149</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Wine -->
+                <div class="menu-category" data-category="wine">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Wine</h3><div class="flex-1 h-px bg-coffee-800"></div><span class="text-[10px] text-coffee-500 uppercase tracking-widest hidden sm:inline">Glass · Bottle</span>
+                    </div>
+                    <table class="menu-table">
+                        <thead><tr><th>Item</th><th>Glass</th><th>Bottle</th></tr></thead>
+                        <tbody>
+                            <tr><td>Red Wine</td><td>₱180</td><td>₱750</td></tr>
+                            <tr><td>Moscato</td><td>₱200</td><td>₱800</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Frappe -->
+                <div class="menu-category" data-category="frappe">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Frappe</h3><div class="flex-1 h-px bg-coffee-800"></div><span class="text-[10px] text-coffee-500 uppercase tracking-widest hidden sm:inline">₱199 each</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><div>Double Chocolate<span class="sub" style="display:block;font-size:0.6875rem;color:#7c4b38">Base: Cream</span></div><span class="text-xs text-amber-500 font-semibold">₱199</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><div>Cookies &amp; Cream<span class="sub" style="display:block;font-size:0.6875rem;color:#7c4b38">Base: Cream</span></div><span class="text-xs text-amber-500 font-semibold">₱199</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><div>Strawberries &amp; Cream<span class="sub" style="display:block;font-size:0.6875rem;color:#7c4b38">Base: Cream</span></div><span class="text-xs text-amber-500 font-semibold">₱199</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><div>Coffee Jelly<span class="sub" style="display:block;font-size:0.6875rem;color:#7c4b38">Base: Coffee</span></div><span class="text-xs text-amber-500 font-semibold">₱199</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><div>White Mocha<span class="sub" style="display:block;font-size:0.6875rem;color:#7c4b38">Base: Coffee</span></div><span class="text-xs text-amber-500 font-semibold">₱199</span></div>
+                    </div>
+                </div>
+
+                <!-- Rice Meal -->
+                <div class="menu-category" data-category="rice-meal">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Rice Meal</h3><div class="flex-1 h-px bg-coffee-800"></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Hungarian Rice Meal</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Bacon Rice Meal</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Tocino Rice Meal</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Tapa Rice Meal</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                    </div>
+                </div>
+
+                <!-- Waffle -->
+                <div class="menu-category" data-category="waffle">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Waffle</h3><div class="flex-1 h-px bg-coffee-800"></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Maple Waffle</span><span class="text-xs text-amber-500 font-semibold">₱129</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Chocolate Waffle</span><span class="text-xs text-amber-500 font-semibold">₱129</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Choco Cream Waffle</span><span class="text-xs text-amber-500 font-semibold">₱149</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Bacon Waffle</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                    </div>
+                </div>
+
+                <!-- Bagel -->
+                <div class="menu-category" data-category="bagel">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Bagel</h3><div class="flex-1 h-px bg-coffee-800"></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>House Bagel with Cream Cheese</span><span class="text-xs text-amber-500 font-semibold">₱135</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Onion Bagel with Cream Cheese</span><span class="text-xs text-amber-500 font-semibold">₱165</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>House Bagel Ham &amp; Egg</span><span class="text-xs text-amber-500 font-semibold">₱165</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><div>Artisan Bagel Platter<span class="sub" style="display:block;font-size:0.6875rem;color:#7c4b38">2 House, 2 Onion, cream cheese &amp; jam</span></div><span class="text-xs text-amber-500 font-semibold">₱449</span></div>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-category" data-category="pasta">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Pasta</h3><div class="flex-1 h-px bg-coffee-800"></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Penne Pesto</span><span class="text-xs text-amber-500 font-semibold">₱239</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Penne Bolognese</span><span class="text-xs text-amber-500 font-semibold">₱259</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Penne Carbonara</span><span class="text-xs text-amber-500 font-semibold">₱259</span></div>
+                    </div>
+                </div>
+
+                <!-- Bar Chow -->
+                <div class="menu-category" data-category="bar-chow">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Bar Chow</h3><div class="flex-1 h-px bg-coffee-800"></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Sour Cream Fries</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>BBQ Fries</span><span class="text-xs text-amber-500 font-semibold">₱169</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Cheezy Fries</span><span class="text-xs text-amber-500 font-semibold">₱189</span></div>
+                    </div>
+                    <p class="text-[10px] text-coffee-500 uppercase tracking-widest mb-3">Extras</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Butter</span><span class="text-xs text-amber-500 font-semibold">₱15</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Rice</span><span class="text-xs text-amber-500 font-semibold">₱25</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Egg</span><span class="text-xs text-amber-500 font-semibold">₱25</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Waffle Syrup</span><span class="text-xs text-amber-500 font-semibold">₱15</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Cream Cheese</span><span class="text-xs text-amber-500 font-semibold">₱30</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Cheese Sauce</span><span class="text-xs text-amber-500 font-semibold">₱30</span></div>
+                    </div>
+                </div>
+
+                <!-- Add-Ons -->
+                <div class="menu-category" data-category="add-ons">
+                    <div class="flex items-center gap-4 mb-6"><h3 class="font-title text-xl font-bold text-white uppercase tracking-wider">Add-Ons</h3><div class="flex-1 h-px bg-coffee-800"></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Oatmilk</span><span class="text-xs text-amber-500 font-semibold">₱40</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Espresso</span><span class="text-xs text-amber-500 font-semibold">₱40</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Syrup</span><span class="text-xs text-amber-500 font-semibold">₱35</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Vietnamilk</span><span class="text-xs text-amber-500 font-semibold">₱30</span></div>
+                        <div class="flex justify-between items-center gap-4 py-3 px-4 rounded-xl border border-coffee-900/50 bg-coffee-950/20"><span>Coffee Jelly</span><span class="text-xs text-amber-500 font-semibold">₱30</span></div>
+                    </div>
+                </div></div></section>
+
+        
+
+    <section id="gallery" class="py-24 bg-coffee-950/20 border-t border-coffee-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <div class="text-coffee-400 font-semibold tracking-widest text-xs uppercase">The Sanctuary Tour</div>
+                <h2 class="font-title text-3xl sm:text-4xl font-black text-white">Step Inside Kalinaw Coffee Co.</h2>
+                <p class="text-coffee-300 text-sm">Tap any photograph below to see more details of that space.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/acoustic-lounge.png', 'Comfortable Acoustic Lounge', 'Our acoustic guitar station and luxurious leather sofa area.')">
+                    <img src="images/acoustic-lounge.png" alt="Acoustic lounge" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Lounge</span><strong class="text-white text-sm block">Acoustic Lounge Area</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/warm-dining-area.png', 'Warm Meeting Spaces', 'Charming wooden dining tables bathed in warm ambient light.')">
+                    <img src="images/warm-dining-area.png" alt="Dining area" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Dining</span><strong class="text-white text-sm block">Warm Seating & Murals</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/board-games-shelf.png', 'Premium Game Selections', 'Extensive board game rack with Exploding Kittens, Jenga, Scrabble, and Coup.')">
+                    <img src="images/board-games-shelf.png" alt="Board games" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Games</span><strong class="text-white text-sm block">Board Games Shelf</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/books-literature-shelf.png', 'Literature & Reading Rack', 'Curated selection of literature for study and leisure.')">
+                    <img src="images/books-literature-shelf.png" alt="Bookshelf" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Literature</span><strong class="text-white text-sm block">Books & Reading Nook</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/batman-mech-figurine.png', 'Action Figurines', 'High-detail collectibles including Batman mech suits.')">
+                    <img src="images/batman-mech-figurine.png" alt="Figurines" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Collectibles</span><strong class="text-white text-sm block">Action Figurines</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/collaboration-table.png', 'Grand Collaboration Table', 'Ideal for team projects and study circles.')">
+                    <img src="images/collaboration-table.png" alt="Meeting table" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Collaboration</span><strong class="text-white text-sm block">Project Table</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/acoustic-guitar-ukulele.png', 'Acoustic Instruments', 'Guitar and Mahalo ukulele available for guests.')">
+                    <img src="images/acoustic-guitar-ukulele.png" alt="Instruments" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Music</span><strong class="text-white text-sm block">Acoustic Instruments</strong></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-2xl overflow-hidden border border-coffee-800/60 shadow-lg cursor-pointer" onclick="openPhotoModal('images/kalinaw-logo.png', 'Kalinaw Coffee Identity', 'The official rustic floral identity of Kalinaw Coffee Co.')">
+                    <img src="images/kalinaw-logo.png" alt="Logo" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500 bg-white" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cozyDark via-transparent to-transparent opacity-80 flex flex-col justify-end p-4"><span class="text-amber-500 text-[10px] font-bold uppercase tracking-wider block mb-1">Brand</span><strong class="text-white text-sm block">Kalinaw Botanical Stamp</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-5 space-y-8">
+                <div class="space-y-4">
+                    <div class="text-coffee-400 font-semibold tracking-widest text-xs uppercase">Find Peace Here</div>
+                    <h2 class="font-title text-3xl sm:text-4xl font-black text-white">How to Reach Us</h2>
+                    <p class="text-coffee-300 text-sm">1914 C.M. Recto Ave, Quiapo, Manila — near LRT-2 Recto and LRT-1 Doroteo Jose.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex gap-4"><div class="w-12 h-12 rounded-xl bg-coffee-950 border border-coffee-800/60 flex items-center justify-center text-amber-500 shrink-0"><i class="fa-solid fa-map-location-dot"></i></div><div><strong class="text-white block text-sm">Address</strong><span class="text-xs text-coffee-300 block mt-1">1914 C.M Recto Avenue, Quiapo, Manila, Philippines, 1624</span></div></div>
+                    <div class="flex gap-4"><div class="w-12 h-12 rounded-xl bg-coffee-950 border border-coffee-800/60 flex items-center justify-center text-amber-500 shrink-0"><i class="fa-solid fa-phone-volume"></i></div><div><strong class="text-white block text-sm">Phone</strong><a href="tel:09455288960" class="text-xs text-coffee-300 hover:text-amber-500 block mt-1">0945 528 8960</a></div></div>
+                    <div class="flex gap-4"><div class="w-12 h-12 rounded-xl bg-coffee-950 border border-coffee-800/60 flex items-center justify-center text-amber-500 shrink-0"><i class="fa-solid fa-envelope-open-text"></i></div><div><strong class="text-white block text-sm">Email</strong><a href="mailto:franchise@kalinawcoffee.com" class="text-xs text-coffee-300 hover:text-amber-500 block mt-1">franchise@kalinawcoffee.com</a></div></div>
+                    <div class="rounded-xl overflow-hidden border border-coffee-800 aspect-video"><iframe src="https://maps.google.com/maps?q=1914+C.M.+Recto+Avenue,+Quiapo,+Manila,+Philippines&hl=en&z=16&output=embed" width="100%" height="100%" style="border:0;min-height:200px" loading="lazy" title="Map" allowfullscreen></iframe></div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 bg-coffee-950/40 border border-coffee-900/80 rounded-2xl p-8 shadow-xl relative glow-amber">
+                <div class="absolute -top-4 right-6 bg-coffee-600 border border-coffee-500 text-white font-bold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full">Franchise Available</div>
+                <h3 class="font-title text-2xl font-bold text-white mb-2">Send us a message</h3>
+                <p class="text-xs text-coffee-300 mb-6">Reserve a table, book a meeting, or enquire about franchise opportunities.</p>
+                <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label class="block text-[10px] uppercase tracking-wider font-bold text-coffee-300 mb-1">Full Name</label><input type="text" required class="w-full bg-cozyDark border border-coffee-800 rounded-lg py-2.5 px-4 text-xs text-white focus:outline-none focus:border-amber-500"></div>
+                        <div><label class="block text-[10px] uppercase tracking-wider font-bold text-coffee-300 mb-1">Email</label><input type="email" required class="w-full bg-cozyDark border border-coffee-800 rounded-lg py-2.5 px-4 text-xs text-white focus:outline-none focus:border-amber-500"></div>
+                    </div>
+                    <div><label class="block text-[10px] uppercase tracking-wider font-bold text-coffee-300 mb-1">Message</label><textarea rows="4" required class="w-full bg-cozyDark border border-coffee-800 rounded-lg py-2.5 px-4 text-xs text-white focus:outline-none focus:border-amber-500"></textarea></div>
+                    <button type="submit" class="w-full bg-coffee-600 hover:bg-coffee-500 text-white font-semibold py-3 px-6 rounded-lg text-xs uppercase tracking-wider"><i class="fa-regular fa-paper-plane"></i> Send Inquiry</button>
+                </form>
+                <div id="form-feedback" class="hidden mt-4 p-4 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs text-center"><i class="fa-solid fa-circle-check mr-1.5"></i> Thank you! We will contact you soon.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-coffee-950 border-t border-coffee-900/60 py-16 text-coffee-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="space-y-4">
+                <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full overflow-hidden border border-coffee-500/30 bg-white p-1"><img src="images/kalinaw-logo.png" alt="Logo" class="w-full h-full object-contain"></div><span class="font-title text-lg font-bold text-white">Kalinaw Coffee</span></div>
+                <p class="text-xs text-coffee-300">Specialty coffee, literature, collectibles, and live music in Recto, Manila.</p>
+                <a href="https://www.facebook.com/profile.php?id=61562038970374" target="_blank" class="text-lg hover:text-white"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="space-y-4"><strong class="text-white text-xs uppercase tracking-widest block">Quick Links</strong><ul class="space-y-2 text-xs"><li><a href="#about" class="hover:text-white">The Café</a></li><li><a href="#vibe" class="hover:text-white">Our Vibe</a></li><li><a href="#menu" class="hover:text-white">Full Menu</a></li><li><a href="#gallery" class="hover:text-white">Gallery</a></li></ul></div>
+            <div class="space-y-4"><strong class="text-white text-xs uppercase tracking-widest block">Hours</strong><ul class="space-y-2 text-xs"><li class="flex justify-between gap-4"><span>Mon – Fri</span><span class="text-white">8 AM – 2 AM</span></li><li class="flex justify-between gap-4"><span>Sat – Sun</span><span class="text-white">8 AM – 12 AM</span></li></ul></div>
+            <div class="space-y-4"><strong class="text-white text-xs uppercase tracking-widest block">Franchise</strong><a href="mailto:franchise@kalinawcoffee.com" class="text-xs text-amber-500 font-semibold">franchise@kalinawcoffee.com</a></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-coffee-900/40 text-center text-xs text-coffee-500"><p>&copy; 2026 Kalinaw Coffee Co. All rights reserved.</p></div>
+    </footer>
+
+    <div id="photo-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closePhotoModal()">
+        <div class="relative max-w-3xl w-full bg-coffee-950 rounded-2xl border border-coffee-800 p-6" onclick="event.stopPropagation()">
+            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-coffee-900 text-white border border-coffee-800" onclick="closePhotoModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="aspect-[4/3] rounded-xl overflow-hidden border border-coffee-900"><img id="modal-img" src="" alt="" class="w-full h-full object-contain"></div>
+            <h4 id="modal-title" class="font-title text-xl font-bold text-white mt-4"></h4>
+            <p id="modal-desc" class="text-xs text-coffee-300 mt-1"></p>
+        </div>
+    </div>
+
+    <script>
+        const heroSlides = [
+            { img: 'images/acoustic-lounge.png', title: 'Comfortable Lounging', desc: 'Plush leather seating with acoustic instruments.' },
+            { img: 'images/collaboration-table.png', title: 'Modern Meeting Room', desc: 'Premium board game table for group strategy.' },
+            { img: 'images/warm-dining-area.png', title: 'Warm Atmosphere', desc: 'Amber lit tables surrounded by cozy murals.' }
+        ];
+        let activeSlideIndex = 0;
+        function changeHeroSlide(img, title, desc) {
+            const heroImg = document.getElementById('hero-slider-img');
+            heroImg.style.opacity = 0;
+            setTimeout(() => { heroImg.src = img; document.getElementById('hero-slider-title').textContent = title; document.getElementById('hero-slider-desc').textContent = desc; heroImg.style.opacity = 1; }, 250);
+            for (let i = 0; i < 3; i++) { const dot = document.getElementById('dot-' + i); if (dot) dot.className = img.includes(heroSlides[i].img) ? 'w-3 h-3 rounded-full bg-amber-500' : 'w-3 h-3 rounded-full bg-coffee-800 hover:bg-coffee-600'; }
+        }
+        setInterval(() => { activeSlideIndex = (activeSlideIndex + 1) % heroSlides.length; const s = heroSlides[activeSlideIndex]; changeHeroSlide(s.img, s.title, s.desc); }, 6000);
+        const moodData = {
+            play: { img: 'images/board-games-shelf.png', tag: 'Social Playtime', title: 'Unplug and Roll the Dice', desc: 'Gather for Exploding Kittens, Coup, UNO, and Jenga!', tags: ['Exploding Kittens','Coup','UNO','Jenga'] },
+            study: { img: 'images/books-literature-shelf.png', tag: 'Study Space', title: 'Curated Literature', desc: 'Books, Wi-Fi, and warm ambient glow for study sessions.', tags: ['Library','Study Tables','Wi-Fi'] },
+            jam: { img: 'images/acoustic-guitar-ukulele.png', tag: 'Creative Ambiance', title: 'Strum Your Vibe', desc: 'Acoustic guitar and ukulele open for anyone to play.', tags: ['Guitar','Ukulele','Open Mic'] },
+            marvel: { img: 'images/batman-mech-figurine.png', tag: 'Collectibles', title: 'Action Figures', desc: 'Detailed figurines in glass displays for collectors.', tags: ['Batman','Marvel','Geek Culture'] }
+        };
+        function setMood(key) {
+            const d = moodData[key]; if (!d) return;
+            const card = document.getElementById('mood-card'); card.style.opacity = '0.5';
+            setTimeout(() => {
+                document.getElementById('mood-img').src = d.img;
+                document.getElementById('mood-tag').textContent = d.tag;
+                document.getElementById('mood-title').textContent = d.title;
+                document.getElementById('mood-desc').textContent = d.desc;
+                document.getElementById('mood-tags').innerHTML = d.tags.map(t => '<span class="px-2.5 py-1 rounded bg-coffee-900 text-coffee-300 text-xs font-medium">' + t + '</span>').join('');
+                card.style.opacity = '1';
+            }, 200);
+            ['play','study','jam','marvel'].forEach(b => { const btn = document.getElementById('mood-btn-' + b); btn.className = b === key ? 'px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-coffee-600 text-white border border-coffee-500' : 'px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-coffee-950/80 text-coffee-300 border border-coffee-800 hover:bg-coffee-900'; });
+        }
+        const menuCategories = ['all','caffeine','anti-caffeine','wine','frappe','rice-meal','waffle','bagel','pasta','bar-chow','add-ons'];
+        function filterMenu(category) {
+            document.querySelectorAll('.menu-category').forEach(s => { s.style.display = (category === 'all' || s.getAttribute('data-category') === category) ? 'block' : 'none'; });
+            menuCategories.forEach(c => { const btn = document.getElementById('menu-btn-' + c); if (!btn) return; btn.className = c === category ? 'menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-600 text-white' : 'menu-filter-btn px-3 py-2 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-coffee-950/80 text-coffee-300 hover:text-white'; });
+        }
+        function openPhotoModal(img, title, desc) { document.getElementById('modal-img').src = img; document.getElementById('modal-title').textContent = title; document.getElementById('modal-desc').textContent = desc; document.getElementById('photo-modal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+        function closePhotoModal() { document.getElementById('photo-modal').classList.add('hidden'); document.body.style.overflow = 'auto'; }
+        function handleFormSubmit(e) { e.preventDefault(); document.getElementById('form-feedback').classList.remove('hidden'); document.getElementById('contact-form').reset(); setTimeout(() => document.getElementById('form-feedback').classList.add('hidden'), 6000); }
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => { header.classList.toggle('shadow-lg', window.scrollY > 20); header.classList.toggle('shadow-black/30', window.scrollY > 20); }, { passive: true });
+    </script>
+
+</body>
+</html>
